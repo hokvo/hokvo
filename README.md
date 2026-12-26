@@ -47,6 +47,7 @@
 | [GHSA-qpxr-qhhh-r649](https://github.com/Cerebellum-Network/cere-ddc-sdk-js/security/advisories/GHSA-qpxr-qhhh-r649) | **cere-ddc-sdk-js** | CNS records accepted without signature or signer verification | 🟠 Medium |
 | [GHSA-v57c-65hw-v6vr](https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-v57c-65hw-v6vr) | **FreeRDP** | NULL-pointer dereference on `CACHED_BRUSH` cache miss (server-triggered client crash) | 🟠 Medium |
 | [GHSA-q8wh-f9fh-6gj9](https://github.com/nostrdevkit/nostr/security/advisories/GHSA-q8wh-f9fh-6gj9) | **rust-nostr** (NWC) | Wallet response not bound to the request it answers | 🟠 Medium |
+| [GHSA-whwx-jj37-4gg5](https://github.com/xoloki/wsts/security/advisories/GHSA-whwx-jj37-4gg5) | **wsts** | FROST coordinator accepts unvalidated DKG polynomial commitments | 🟠 Medium |
 | [GHSA-33hm-36v7-39g9](https://github.com/hewigovens/hw-core/security/advisories/GHSA-33hm-36v7-39g9) | **hw-core** | THP host accepted paired state without a credential | 🟠 Medium |
 | [GHSA-mj75-4pfh-7q38](https://github.com/tari-project/universe/security/advisories/GHSA-mj75-4pfh-7q38) | **Tari Universe** | Unvalidated postMessage sender reached privileged tapplet signer methods | 🟠 Medium |
 | [noah PR #445](https://github.com/smolcars/noah/pull/445) | **Noah wallet** | Unauthenticated LNURL invoice submission — server accepted any payee's invoice (fixed, credited) | 🟠 Medium |
@@ -62,7 +63,7 @@
 <div align="center">
 
 <sub><b>Accepted, awaiting publication</b> (details embargoed until upstream release):
-SoftEtherVPN (×4) · cyrus-sasl · wsts (Weighted Schnorr Threshold Signatures)</sub>
+SoftEtherVPN (×4) · cyrus-sasl · Bisq · libBLS</sub>
 
 </div>
 
