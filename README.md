@@ -43,6 +43,7 @@
 | Advisory | Project | What | Severity |
 |:---------|:--------|:-----|:--------:|
 | [GHSA-rrw4-997q-2j9r](https://github.com/Cosmian/kms/security/advisories/GHSA-rrw4-997q-2j9r) | **Cosmian KMS** | Unauthenticated admin access in vault-token-only mode + unwrapped key storage | 🔴 High |
+| [CVE-2026-163044](https://www.cve.org/CVERecord?id=CVE-2026-163044) | **GNOME glib-networking** | macOS OpenSSL backend ignores `kSecTrustSettingsResultDeny` for System keychain root CAs (CVSS 7.4) | 🔴 High |
 | [CVE-2026-77050](https://www.cve.org/CVERecord?id=CVE-2026-77050) | **Django** 5.2 / 6.0 / 6.1 | DoS in `get_supported_language_variant()` (CVE, credited as reporter) | 🟠 Medium |
 | [GHSA-qpxr-qhhh-r649](https://github.com/Cerebellum-Network/cere-ddc-sdk-js/security/advisories/GHSA-qpxr-qhhh-r649) | **cere-ddc-sdk-js** | CNS records accepted without signature or signer verification | 🟠 Medium |
 | [GHSA-v57c-65hw-v6vr](https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-v57c-65hw-v6vr) | **FreeRDP** | NULL-pointer dereference on `CACHED_BRUSH` cache miss (server-triggered client crash) | 🟠 Medium |
@@ -64,7 +65,7 @@
 <div align="center">
 
 <sub><b>Accepted, awaiting publication</b> (details embargoed until upstream release):
-SoftEtherVPN (×4) · Pomerium (×2) · systemd · cyrus-sasl · Bisq · libBLS</sub>
+SoftEtherVPN (×4) · Pomerium (×2) · systemd (fix merged in PR #45706) · cyrus-sasl · Bisq · libBLS</sub>
 
 </div>
 
